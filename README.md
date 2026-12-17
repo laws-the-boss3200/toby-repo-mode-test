@@ -1,2 +1,3 @@
-# toby-repo-mode-test
-Tiny test repo for Toby repo mode proof (planted bug).
+# Toby Repo Mode Test
+
+Tiny Node project with one planted bug. Run `npm test` (or `node --test`) to see it fail.
